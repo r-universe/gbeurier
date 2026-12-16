@@ -15,7 +15,7 @@
 [submodule "n4m"]
 	path = n4m
 	url = https://github.com/GBeurier/nirs4all-methods
-	branch = 25041f88bebb21a19748799c1681e138a3d55dfb
+	branch = 0f37c1918a3eadaad09c9031850056e8020bd644
 	subdir = bindings/r/n4m
 [submodule "nirs4all"]
 	path = nirs4all
@@ -39,5 +39,5 @@
 [submodule "pls4all"]
 	path = pls4all
 	url = https://github.com/GBeurier/nirs4all-methods
-	branch = 25041f88bebb21a19748799c1681e138a3d55dfb
+	branch = 0f37c1918a3eadaad09c9031850056e8020bd644
 	subdir = bindings/r/pls4all
